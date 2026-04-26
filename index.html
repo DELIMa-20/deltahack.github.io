@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هاك دلتا | أفضل أداة لتنفيذ سكربتات روبلوكس 2026</title>
+<meta name="description" content="هاك دلتا - أقوى وأسرع أداة لتنفيذ سكربتات Roblox في 2026. تحميل مجاني، بدون مفتاح، دعم كامل للعربية. دلتا إكزيكيوتور الرسمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #FFD700;
+    --gold-light: #FFE566;
+    --gold-dark: #B8960C;
+    --black: #0A0A0A;
+    --dark: #111117;
+    --dark2: #16161F;
+    --dark3: #1E1E2A;
+    --accent: #00E5FF;
+    --accent2: #FF6B35;
+    --white: #F5F5F5;
+    --gray: #8888A0;
+    --red: #FF3B3B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    direction: rtl;
+    overflow-x: hidden;
+    line-height: 1.8;
+  }
+
+  /* ========== PARTICLES CANVAS ========== */
+  #particles {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  /* ========== NAV ========== */
+  nav {
+    position: fixed;
+    top: 0; width: 100%;
+    z-index: 1000;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10,10,10,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,215,0,0.15);
+  }
+
+  .nav-logo {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: var(--gold);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    text-shadow: 0 0 20px rgba(255,215,0,0.5);
+  }
+
+  .nav-logo span { color: var(--accent); }
+
+  .nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-btn {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--black) !important;
+    padding: 10px 22px !important;
+    border-radius: 8px;
+    font-weight: 700 !important;
+    transition: all 0.3s !important;
+    box-shadow: 0 4px 15px rgba(255,215,0,0.3);
+  }
+
+  .nav-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255,215,0,0.5) !important;
+    color: var(--black) !important;
+  }
+
+  /* ========== HERO ========== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 5% 80px;
+    overflow: hidden;
+    z-index: 1;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 900px; height: 900px;
+    background: radial-gradient(circle, rgba(255,215,0,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -2px; left: 0;
+    width: 100%; height: 150px;
+    background: linear-gradient(to top, var(--dark), transparent);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,215,0,0.1);
+    border: 1px solid rgba(255,215,0,0.3);
+    color: var(--gold);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 28px;
+    animation: fadeDown 0.8s ease;
+  }
+
+  .badge-dot {
+    width: 8px; height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+  }
+
+  .hero h1 {
+    font-family: 'Cairo', sans-serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 28px;
+    animation: fadeUp 0.9s ease 0.1s both;
+  }
+
+  .hero h1 .highlight {
+    background: linear-gradient(135deg, var(--gold), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--gray);
+    max-width: 650px;
+    margin: 0 auto 48px;
+    animation: fadeUp 0.9s ease 0.2s both;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeUp 0.9s ease 0.3s both;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--black);
+    padding: 18px 40px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 1.15rem;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 8px 30px rgba(255,215,0,0.35);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+  }
+
+  .btn-primary:hover::before { left: 100%; }
+
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255,215,0,0.5);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid rgba(255,215,0,0.4);
+    color: var(--gold);
+    padding: 18px 40px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.3s;
+    background: rgba(255,215,0,0.05);
+  }
+
+  .btn-secondary:hover {
+    background: rgba(255,215,0,0.12);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 70px;
+    flex-wrap: wrap;
+    animation: fadeUp 0.9s ease 0.4s both;
+  }
+
+  .stat-item { text-align: center; }
+
+  .stat-num {
+    font-family: 'Cairo', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--gray);
+    margin-top: 4px;
+  }
+
+  /* ========== SECTIONS ========== */
+  section {
+    position: relative;
+    z-index: 1;
+    padding: 90px 5%;
+  }
+
+  .section-dark { background: var(--dark); }
+  .section-darker { background: var(--dark2); }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .section-tag {
+    display: inline-block;
+    background: rgba(0,229,255,0.1);
+    border: 1px solid rgba(0,229,255,0.25);
+    color: var(--accent);
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 18px;
+  }
+
+  .section-title .g {
+    background: linear-gradient(135deg, var(--gold), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .section-desc {
+    color: var(--gray);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.9;
+  }
+
+  /* ========== FEATURES GRID ========== */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .feature-card {
+    background: var(--dark3);
+    border: 1px solid rgba(255,215,0,0.08);
+    border-radius: 20px;
+    padding: 36px 30px;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 100%; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .feature-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255,215,0,0.25);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  }
+
+  .feature-card:hover::before { opacity: 1; }
+
+  .feature-icon {
+    width: 60px; height: 60px;
+    background: linear-gradient(135deg, rgba(255,215,0,0.15), rgba(0,229,255,0.05));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 22px;
+    border: 1px solid rgba(255,215,0,0.15);
+  }
+
+  .feature-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--white);
+  }
+
+  .feature-desc {
+    color: var(--gray);
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  /* ========== HOW IT WORKS ========== */
+  .steps-container {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .steps-line {
+    position: absolute;
+    right: 28px; top: 60px; bottom: 60px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), var(--accent));
+    opacity: 0.3;
+  }
+
+  .step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 50px;
+    position: relative;
+  }
+
+  .step-num {
+    min-width: 58px; height: 58px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 900;
+    font-size: 1.3rem;
+    color: var(--black);
+    flex-shrink: 0;
+    box-shadow: 0 0 25px rgba(255,215,0,0.3);
+    position: relative;
+    z-index: 1;
+  }
+
+  .step-content {
+    background: var(--dark3);
+    border: 1px solid rgba(255,215,0,0.1);
+    border-radius: 16px;
+    padding: 28px;
+    flex: 1;
+    transition: border-color 0.3s;
+  }
+
+  .step-content:hover { border-color: rgba(255,215,0,0.3); }
+
+  .step-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--gold);
+  }
+
+  .step-desc { color: var(--gray); font-size: 0.95rem; line-height: 1.8; }
+
+  /* ========== COMPARISON TABLE ========== */
+  .compare-wrapper {
+    max-width: 950px;
+    margin: 0 auto;
+    overflow-x: auto;
+  }
+
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  .compare-table th {
+    padding: 18px 24px;
+    text-align: center;
+    font-weight: 700;
+    border-bottom: 2px solid rgba(255,215,0,0.2);
+  }
+
+  .compare-table th:first-child { text-align: right; }
+
+  .compare-table th.th-delta {
+    color: var(--gold);
+    background: rgba(255,215,0,0.05);
+    border-radius: 12px 12px 0 0;
+  }
+
+  .compare-table td {
+    padding: 15px 24px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: var(--gray);
+  }
+
+  .compare-table td:first-child {
+    text-align: right;
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  .compare-table td.td-delta { background: rgba(255,215,0,0.04); }
+
+  .check { color: #4ADE80; font-size: 1.3rem; }
+  .cross { color: var(--red); font-size: 1.3rem; }
+  .partial { color: var(--gold); font-size: 1rem; }
+
+  /* ========== SCRIPTS SECTION ========== */
+  .scripts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .script-card {
+    background: var(--dark3);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 26px 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: all 0.3s;
+    cursor: default;
+  }
+
+  .script-card:hover {
+    border-color: rgba(255,215,0,0.3);
+    transform: translateX(-4px);
+    background: rgba(255,215,0,0.04);
+  }
+
+  .script-icon { font-size: 2.2rem; flex-shrink: 0; }
+
+  .script-info .script-name {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  .script-info .script-cat {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* ========== FAQ ========== */
+  .faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 14px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    background: var(--dark3);
+    transition: border-color 0.3s;
+  }
+
+  .faq-item:hover { border-color: rgba(255,215,0,0.2); }
+
+  .faq-q {
+    padding: 22px 26px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    user-select: none;
+  }
+
+  .faq-arrow {
+    color: var(--gold);
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+  }
+
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s;
+    color: var(--gray);
+    font-size: 0.95rem;
+    line-height: 1.9;
+    padding: 0 26px;
+  }
+
+  .faq-item.open .faq-a {
+    max-height: 300px;
+    padding: 0 26px 22px;
+  }
+
+  /* ========== CONTENT ARTICLE ========== */
+  .article-content {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .article-content h2 {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 800;
+    margin: 50px 0 20px;
+    color: var(--gold);
+    padding-right: 20px;
+    border-right: 4px solid var(--gold);
+  }
+
+  .article-content h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 30px 0 14px;
+    color: var(--accent);
+  }
+
+  .article-content p {
+    color: #BCBCCC;
+    font-size: 1.02rem;
+    line-height: 2;
+    margin-bottom: 18px;
+  }
+
+  .article-content ul {
+    list-style: none;
+    margin: 18px 0;
+    padding-right: 8px;
+  }
+
+  .article-content ul li {
+    color: #BCBCCC;
+    font-size: 1rem;
+    line-height: 1.9;
+    padding: 6px 0;
+    padding-right: 28px;
+    position: relative;
+  }
+
+  .article-content ul li::before {
+    content: '◆';
+    position: absolute;
+    right: 0;
+    color: var(--gold);
+    font-size: 0.6rem;
+    top: 12px;
+  }
+
+  .info-box {
+    background: rgba(0,229,255,0.06);
+    border: 1px solid rgba(0,229,255,0.2);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 28px 0;
+    color: #BCBCCC;
+    font-size: 0.97rem;
+    line-height: 1.9;
+  }
+
+  .info-box strong { color: var(--accent); }
+
+  .warn-box {
+    background: rgba(255,107,53,0.07);
+    border: 1px solid rgba(255,107,53,0.25);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 28px 0;
+    color: #BCBCCC;
+    font-size: 0.97rem;
+    line-height: 1.9;
+  }
+
+  .warn-box strong { color: var(--accent2); }
+
+  /* ========== CTA ========== */
+  .cta-section {
+    background: linear-gradient(135deg, rgba(255,215,0,0.07), rgba(0,229,255,0.04));
+    border: 1px solid rgba(255,215,0,0.15);
+    border-radius: 28px;
+    padding: 70px 5%;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .cta-section h2 {
+    font-family: 'Cairo', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    margin-bottom: 18px;
+  }
+
+  .cta-section p {
+    color: var(--gray);
+    margin-bottom: 40px;
+    font-size: 1.05rem;
+  }
+
+  /* ========== FOOTER ========== */
+  footer {
+    background: var(--black);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 50px 5% 30px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .footer-logo {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .footer-logo span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 24px 0;
+  }
+
+  .footer-links a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-copy { color: rgba(255,255,255,0.2); font-size: 0.82rem; margin-top: 20px; }
+
+  /* ========== FLOATING DL BTN ========== */
+  .float-dl {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    z-index: 999;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--black);
+    padding: 15px 26px;
+    border-radius: 50px;
+    font-weight: 900;
+    font-size: 0.95rem;
+    text-decoration: none;
+    box-shadow: 0 8px 30px rgba(255,215,0,0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: floatBounce 3s ease-in-out infinite;
+    transition: transform 0.3s;
+  }
+
+  .float-dl:hover { transform: scale(1.05); }
+
+  /* ========== DIVIDER ========== */
+  .divider {
+    width: 80px; height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--accent));
+    margin: 0 auto 24px;
+    border-radius: 2px;
+  }
+
+  /* ========== KEYFRAMES ========== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  @keyframes floatBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero-stats { gap: 30px; }
+    .steps-line { display: none; }
+    .float-dl { bottom: 20px; left: 50%; transform: translateX(-50%); }
+    .float-dl:hover { transform: translateX(-50%) scale(1.05); }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- FLOATING DOWNLOAD -->
+<a href="https://deltaxexecutors.pro/%d8%aa%d8%ad%d9%85%d9%8a%d9%84/" class="float-dl" target="_blank">
+  ⬇️ تحميل مجاني
+</a>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">هاك<span>دلتا</span></a>
+  <ul class="nav-links">
+    <li><a href="#features">المميزات</a></li>
+    <li><a href="#how">طريقة التثبيت</a></li>
+    <li><a href="#scripts">السكربتات</a></li>
+    <li><a href="#faq">الأسئلة الشائعة</a></li>
+    <li><a href="https://deltaxexecutors.pro/%d8%aa%d8%ad%d9%85%d9%8a%d9%84/" class="nav-btn" target="_blank">⬇️ تحميل الآن</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="badge">
+      <div class="badge-dot"></div>
+      الإصدار v2.716 — محدّث أبريل 2026
+    </div>
+    <h1>
+      الأداة الأولى عالمياً<br>
+      <span class="highlight"><a href="https://deltaxexecutors.pro/" target="_blank" style="text-decoration:none; background: linear-gradient(135deg, var(--gold), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">هاك دلتا</a></span><br>
+      لروبلوكس 2026
+    </h1>
+    <p class="hero-sub">
+      منفّذ سكربتات Roblox الأقوى والأسرع — بدون مفتاح، بدون حظر، بدون تعقيد.
+      استمتع بتجربة لعب لا محدودة مع أحدث إصدار رسمي.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://deltaxexecutors.pro/%d8%aa%d8%ad%d9%85%d9%8a%d9%84/" class="btn-primary" target="_blank">
+        ⬇️ تحميل هاك دلتا مجاناً
+      </a>
+      <a href="#how" class="btn-secondary">
+        📖 دليل التثبيت
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">+5M</span>
+        <span class="stat-label">مستخدم نشط</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">98%</span>
+        <span class="stat-label">معدل النجاح</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">Level 8</span>
+        <span class="stat-label">دعم Lua</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">مجاني</span>
+        <span class="stat-label">بالكامل</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section-dark">
+  <div class="section-header">
+    <div class="section-tag">⚡ المميزات</div>
+    <h2 class="section-title">لماذا <span class="g">هاك دلتا</span> هو الخيار الأول؟</h2>
+    <div class="divider"></div>
+    <p class="section-desc">جمعنا كل ما يحتاجه لاعب روبلوكس في أداة واحدة متكاملة</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🚀</div>
+      <div class="feature-title">حقن فائق السرعة</div>
+      <div class="feature-desc">تقنية حقن متطورة تُنفّذ السكربتات في أجزاء من الثانية دون أي تأخير أو تعليق في اللعبة، حتى في أكثر الألعاب تعقيداً.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔑</div>
+      <div class="feature-title">بدون مفتاح تحقق</div>
+      <div class="feature-desc">لا إعلانات، لا انتظار، لا متاعب. ادخل مباشرة وابدأ تشغيل سكربتاتك دون الحاجة لأي مفتاح أو كود تحقق مزعج.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🛡️</div>
+      <div class="feature-title">حماية متقدمة من الحظر</div>
+      <div class="feature-desc">نظام Anti-Ban مدمج يستخدم تقنيات حقن ذكية تحافظ على سلامة حسابك وتقلل نسبة الاكتشاف إلى الحد الأدنى.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📜</div>
+      <div class="feature-title">دعم Lua المستوى 8</div>
+      <div class="feature-desc">يدعم تنفيذ سكربتات Lua من المستوى 8 الكامل، مما يتيح تشغيل أعقد السكربتات دون أخطاء أو توقف مفاجئ.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <div class="feature-title">متعدد المنصات</div>
+      <div class="feature-desc">يعمل على أجهزة Android، iOS، وWindows. نفس التجربة الاحترافية سواء على هاتفك أو حاسوبك.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌐</div>
+      <div class="feature-title">واجهة عربية كاملة</div>
+      <div class="feature-desc">الوحيد بين منفّذات روبلوكس بدعم كامل للغة العربية — عرض صحيح للنصوص والسكربتات بدون رموز مكسورة.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📚</div>
+      <div class="feature-title">مكتبة سكربتات مدمجة</div>
+      <div class="feature-desc">آلاف السكربتات الجاهزة للبلوكس فروت، بيترا، وغيرها. ابحث وشغّل مباشرة من داخل التطبيق دون مغادرته.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔄</div>
+      <div class="feature-title">تحديثات تلقائية</div>
+      <div class="feature-desc">يتحقق هاك دلتا تلقائياً من التحديثات ويثبتها بنقرة واحدة، مما يضمن التوافق مع أحدث تصحيحات روبلوكس دائماً.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💎</div>
+      <div class="feature-title">مجاني 100%</div>
+      <div class="feature-desc">لا اشتراكات، لا رسوم خفية، لا مشتريات داخل التطبيق. هاك دلتا مجاني بالكامل ومفتوح لجميع اللاعبين.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section-darker">
+  <div class="section-header">
+    <div class="section-tag">📋 دليل التثبيت</div>
+    <h2 class="section-title">كيف تُثبّت <span class="g">هاك دلتا</span>؟</h2>
+    <div class="divider"></div>
+    <p class="section-desc">خطوات بسيطة وواضحة — مناسبة للمبتدئين والمحترفين على حد سواء</p>
+  </div>
+  <div class="steps-container">
+    <div class="steps-line"></div>
+    <div class="step-item">
+      <div class="step-num">١</div>
+      <div class="step-content">
+        <div class="step-title">اضغط على زر التحميل</div>
+        <div class="step-desc">اضغط على زر "تحميل هاك دلتا" في هذه الصفحة، وسيتم توجيهك إلى الصفحة الرسمية لتنزيل ملف APK (للأندرويد) أو الإصدار المناسب لجهازك.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">٢</div>
+      <div class="step-content">
+        <div class="step-title">فعّل التثبيت من مصادر غير معروفة</div>
+        <div class="step-desc">على أجهزة Android: اذهب إلى الإعدادات ← الأمان ← فعّل خيار "السماح بالتثبيت من مصادر غير معروفة". هذه الخطوة ضرورية مرة واحدة فقط.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">٣</div>
+      <div class="step-content">
+        <div class="step-title">ثبّت الملف وافتح التطبيق</div>
+        <div class="step-desc">افتح ملف APK الذي قمت بتحميله واضغط على "تثبيت". بعد اكتمال التثبيت، افتح تطبيق هاك دلتا ومنح الأذونات المطلوبة.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">٤</div>
+      <div class="step-content">
+        <div class="step-title">افتح روبلوكس وادخل إلى اللعبة</div>
+        <div class="step-desc">شغّل روبلوكس وادخل إلى اللعبة التي تريدها. ثم عد إلى هاك دلتا واضغط على زر "Inject" أو "حقن" للاتصال باللعبة.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">٥</div>
+      <div class="step-content">
+        <div class="step-title">اختر سكربتك وشغّله</div>
+        <div class="step-desc">من مكتبة السكربتات المدمجة أو بلصق كود السكربت يدوياً، اضغط "Execute" واستمتع بميزاتك المخصصة داخل اللعبة فوراً!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section-dark">
+  <div class="section-header">
+    <div class="section-tag">🏆 مقارنة</div>
+    <h2 class="section-title">هاك دلتا <span class="g">مقابل</span> المنافسين</h2>
+    <div class="divider"></div>
+    <p class="section-desc">دعنا نقارن بصدق بين الأدوات المتاحة</p>
+  </div>
+  <div class="compare-wrapper">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>الميزة</th>
+          <th class="th-delta">⭐ هاك دلتا</th>
+          <th>أدوات أخرى</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>بدون مفتاح تحقق</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>دعم Lua المستوى 8</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="partial">جزئي</span></td>
+        </tr>
+        <tr>
+          <td>واجهة عربية</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>مجاني بالكامل</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="partial">مدفوع جزئياً</span></td>
+        </tr>
+        <tr>
+          <td>تحديثات تلقائية</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>حماية Anti-Ban</td>
+          <td class="td-delta"><span class="check">✓ متقدم</span></td>
+          <td><span class="partial">أساسي</span></td>
+        </tr>
+        <tr>
+          <td>مكتبة سكربتات مدمجة</td>
+          <td class="td-delta"><span class="check">✓ +1000 سكربت</span></td>
+          <td><span class="cross">✗</span></td>
+        </tr>
+        <tr>
+          <td>Android + iOS + PC</td>
+          <td class="td-delta"><span class="check">✓</span></td>
+          <td><span class="partial">Android فقط</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- SCRIPTS -->
+<section id="scripts" class="section-darker">
+  <div class="section-header">
+    <div class="section-tag">🎮 السكربتات</div>
+    <h2 class="section-title">أشهر السكربتات <span class="g">المدعومة</span></h2>
+    <div class="divider"></div>
+    <p class="section-desc">هاك دلتا يدعم مئات الألعاب وآلاف السكربتات — إليك الأكثر استخداماً</p>
+  </div>
+  <div class="scripts-grid">
+    <div class="script-card">
+      <div class="script-icon">🍎</div>
+      <div class="script-info">
+        <div class="script-name">Blox Fruits</div>
+        <div class="script-cat">فارم تلقائي • قدرات مخصصة</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🌱</div>
+      <div class="script-info">
+        <div class="script-name">Grow a Garden</div>
+        <div class="script-cat">نمو سريع • جمع تلقائي</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">⚔️</div>
+      <div class="script-info">
+        <div class="script-name">Arsenal</div>
+        <div class="script-cat">تصويب تلقائي • تحسين الرؤية</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🏠</div>
+      <div class="script-info">
+        <div class="script-name">Adopt Me</div>
+        <div class="script-cat">فارم سريع • أتمتة كاملة</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🐾</div>
+      <div class="script-info">
+        <div class="script-name">Pet Simulator X</div>
+        <div class="script-cat">جمع عملات • ترقية تلقائية</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🏋️</div>
+      <div class="script-info">
+        <div class="script-name">Gym League</div>
+        <div class="script-cat">تدريب تلقائي • تقوية سريعة</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🌊</div>
+      <div class="script-info">
+        <div class="script-name">King Legacy</div>
+        <div class="script-cat">فارم الثمار • أتمتة المهام</div>
+      </div>
+    </div>
+    <div class="script-card">
+      <div class="script-icon">🔧</div>
+      <div class="script-info">
+        <div class="script-name">Infinite Yield</div>
+        <div class="script-cat">أوامر شاملة • تحكم كامل</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENT ARTICLE -->
+<section class="section-dark">
+  <div class="article-content">
+    <div class="section-header">
+      <div class="section-tag">📖 دليل شامل</div>
+      <h2 class="section-title">كل ما تحتاج معرفته عن <span class="g">هاك دلتا</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <h2>ما هو هاك دلتا؟</h2>
+    <p>
+      <a href="https://deltaxexecutors.pro/" target="_blank" style="color:var(--gold); font-weight:700; text-decoration:none;">هاك دلتا</a> — أو ما يُعرف رسمياً بـ Delta Executor — هو أداة تنفيذ سكربتات متقدمة ومخصصة لعالم روبلوكس (Roblox). يتيح هذا المنفّذ للاعبين حقن سكربتات Lua مخصصة داخل ألعاب روبلوكس، مما يفتح أمامهم إمكانيات لا محدودة من التخصيص والتحكم الكامل في تجربة اللعب. منذ إطلاقه، أصبح هاك دلتا الاختيار الأول لملايين اللاعبين حول العالم، وتحديداً في المنطقة العربية التي نادراً ما تجد أدوات تدعم لغتها بشكل صحيح.
+    </p>
+    <p>
+      تعمل أداة دلتا إكزيكيوتور على مبدأ حقن الكود داخل عملية روبلوكس النشطة، مما يسمح بتشغيل أكواد Lua مخصصة تتفاعل مع عناصر اللعبة الداخلية. هذا يعني قدرتك على فتح ميزات مخفية، أتمتة مهام متكررة مثل الفارم وجمع الموارد، وتحسين تجربة لعبك بطرق لا تستطيع الوصول إليها في النسخة العادية.
+    </p>
+
+    <div class="info-box">
+      <strong>💡 هل تعلم؟</strong> هاك دلتا طوّره فريق "فليكس تك" المتخصص، ويتلقى تحديثات دورية منتظمة للبقاء متوافقاً مع أحدث تحديثات روبلوكس — وهو ما يجعله متميزاً عن كثير من المنافسين الذين يتوقفون عن الدعم بعد فترة.
+    </div>
+
+    <h2>لماذا يختار الملايين هاك دلتا تحديداً؟</h2>
+    <p>
+      السوق مليء بأدوات تنفيذ السكربتات، لكن هاك دلتا يبرز بشكل واضح لأسباب جوهرية لا يمكن تجاهلها. الأمر لا يتعلق فقط بالأداء التقني، بل بتجربة المستخدم الكاملة التي يقدمها.
+    </p>
+    <p>
+      أول ما يلاحظه المستخدم الجديد هو غياب نظام المفاتيح المزعج. معظم المنافسين يجبرونك على المرور بمتاهة من الإعلانات وصفحات التحقق للحصول على مفتاح تشغيل يصلح ليوم واحد فقط. هاك دلتا يلغي هذه العقبة كلياً — تفتح التطبيق، وتبدأ مباشرة.
+    </p>
+    <p>
+      ثانياً، دعم مستوى Lua 8 الكامل يُميّز هاك دلتا تقنياً عن معظم المنافسين المجانيين. هذا الدعم يعني إمكانية تشغيل السكربتات الأكثر تعقيداً وتطوراً، تلك التي تعطي أخطاء أو ترفض العمل على منافسين آخرين. إنه فارق حقيقي يشعر به من يستخدمون سكربتات متقدمة كـ Infinite Yield أو سكربتات المشي في الهواء.
+    </p>
+    <p>
+      ثالثاً، نظام الحماية من الحظر في دلتا إكزيكيوتور من الأكثر تطوراً في السوق. يستخدم تقنيات حقن تحاكي السلوك الطبيعي للعبة، مما يجعل اكتشافها صعباً جداً من قبل نظام مكافحة الغش في روبلوكس. بالطبع لا يوجد ضمان مطلق بأي أداة، لكن هاك دلتا يقدم واحدة من أعلى معدلات الأمان المتاحة.
+    </p>
+
+    <h2>تاريخ هاك دلتا وتطوره</h2>
+    <p>
+      لم يكن هاك دلتا دائماً بهذه القوة. بدأ كمشروع صغير قبل سنوات، يهدف إلى تقديم بديل مجاني لمنفّذات السكربتات المدفوعة. مع الوقت، وبفضل ردود فعل المجتمع وتحديثات مستمرة، تطور ليصبح الأداة التي نعرفها اليوم — مستقرة، سريعة، وموثوقة.
+    </p>
+    <p>
+      كل إصدار جديد يجلب معه تحسينات ملموسة: سرعة حقن أعلى، دعم لسكربتات جديدة، وإصلاح الأخطاء التي أبلغ عنها المستخدمون. هذا النهج التعاوني بين فريق التطوير والمجتمع هو سر استمرار هاك دلتا في صدارة المنافسة رغم الضغط المستمر.
+    </p>
+
+    <h2>هاك دلتا على Android — التجربة الكاملة</h2>
+    <p>
+      تجربة هاك دلتا على أجهزة Android هي الأكثر اكتمالاً. التطبيق مُحسَّن للعمل على الهواتف الذكية بكل أحجامها، ويستهلك موارد منخفضة نسبياً مقارنة بمنافسيه.
+    </p>
+    <ul>
+      <li>ملف APK خفيف الحجم — أقل من 30 ميجابايت</li>
+      <li>يعمل على Android 5.0 وما فوق</li>
+      <li>لا يحتاج صلاحيات Root</li>
+      <li>واجهة محسّنة للشاشات الصغيرة مع أزرار كبيرة وواضحة</li>
+      <li>يعمل في الخلفية دون إيقاف اللعبة</li>
+    </ul>
+
+    <h2>هاك دلتا على iOS والأيفون</h2>
+    <p>
+      نعم، هاك دلتا متاح لأجهزة أبل أيضاً. تجربة iOS تتطلب بعض الخطوات الإضافية مقارنة بالأندرويد بسبب قيود نظام Apple، لكن فريق دلتا يوفر دليلاً مفصلاً يجعل العملية سلسة. النتيجة النهائية هي نفس الأداء القوي الذي يحبه مستخدمو الأندرويد.
+    </p>
+
+    <h2>الفارم والأتمتة — القوة الحقيقية لهاك دلتا</h2>
+    <p>
+      أحد أكثر الاستخدامات شيوعاً لهاك دلتا هو الفارم التلقائي في ألعاب مثل بلوكس فروت وادوبت مي وبت سيميولاتور. بدلاً من قضاء ساعات في مهام متكررة، تُشغّل سكربت فارم ذكي يجمع لك الموارد والعملات أثناء غيابك.
+    </p>
+    <p>
+      في بلوكس فروت مثلاً، يمكنك تشغيل سكربتات تجعل شخصيتك تقتل الوحوش تلقائياً، تجمع الثمار، وترقّي المستوى — كل ذلك بدون تدخل منك. ما كان يستغرق أسابيع يمكن إنجازه في ساعات.
+    </p>
+
+    <div class="warn-box">
+      <strong>⚠️ تنبيه مهم:</strong> استخدام أي أداة تعديل خارجية مع روبلوكس ينطوي على مخاطر محتملة. ننصح بعدم استخدام حسابك الرئيسي والتأكد من فهم سياسات المنصة. استخدم هاك دلتا بمسؤولية وبوعي كامل.
+    </div>
+
+    <h2>مقارنة هاك دلتا مع أشهر المنافسين</h2>
+    <h3>هاك دلتا vs Synapse X</h3>
+    <p>
+      Synapse X أداة مدفوعة كانت تُعتبر الأفضل لفترة طويلة على الكمبيوتر. لكن هاك دلتا تفوّق عليها بكونه مجانياً بالكامل مع أداء تقني مقارب. لمستخدمي الهاتف، هاك دلتا لا منافس له لأن Synapse X غير متاح للهواتف أصلاً.
+    </p>
+    <h3>هاك دلتا vs Arceus X</h3>
+    <p>
+      Arceus X كان منافساً قوياً لكنه توقف عن التحديث في فترات طويلة، مما جعله غير متوافق مع إصدارات روبلوكس الحديثة. هاك دلتا يتمتع بتحديثات أسرع وأكثر انتظاماً، مما يجعله الخيار الأكثر موثوقية في 2026.
+    </p>
+    <h3>هاك دلتا vs Fluxus</h3>
+    <p>
+      Fluxus معروف لكنه يُجبرك على نظام مفاتيح متجدد يومياً وهو مزعج للغاية. هاك دلتا يلغي هذه العقبة كلياً. من ناحية الأداء، هاك دلتا يتفوق في سرعة الحقن ودعم السكربتات الأكثر تعقيداً.
+    </p>
+
+    <h2>نصائح لتحقيق أفضل أداء مع هاك دلتا</h2>
+    <ul>
+      <li>تأكد دائماً من استخدام أحدث إصدار من هاك دلتا للتوافق مع آخر تحديثات روبلوكس</li>
+      <li>أغلق التطبيقات الأخرى قبل الاستخدام لتوفير ذاكرة أكبر</li>
+      <li>حمّل السكربتات فقط من مصادر موثوقة لتجنب السكربتات الضارة</li>
+      <li>انتظر اكتمال تحميل اللعبة قبل الضغط على زر الحقن</li>
+      <li>إذا واجهت خطأ، أعد تشغيل الأداة واللعبة ثم حاول مجدداً</li>
+      <li>اشترك في قناة الإشعارات الرسمية لتلقّي تنبيهات التحديثات فور صدورها</li>
+      <li>استخدم الاتصال بالإنترنت المستقر لضمان تحميل السكربتات بسرعة</li>
+    </ul>
+
+    <h2>متطلبات النظام لهاك دلتا</h2>
+    <p>هاك دلتا مصمم ليعمل على أوسع طيف ممكن من الأجهزة، ومتطلباته متواضعة جداً:</p>
+    <ul>
+      <li>Android: الإصدار 5.0 أو أحدث، مع 2GB RAM على الأقل</li>
+      <li>iOS: الإصدار 13 أو أحدث</li>
+      <li>Windows: نظام 64-bit مع .NET Framework 4.7+</li>
+      <li>مساحة تخزين: أقل من 50 ميجابايت</li>
+      <li>اتصال إنترنت للتحديثات وتحميل السكربتات</li>
+    </ul>
+
+    <h2>هاك دلتا في 2026 — ما الجديد؟</h2>
+    <p>
+      عام 2026 جلب معه تطورات كبيرة في هاك دلتا. الإصدار v2.716 الذي صدر في أبريل 2026 يتضمن تحسيناً جذرياً في محرك الحقن، يجعله أسرع بنسبة تصل إلى 40% مقارنة بالإصدارات السابقة. كما يشمل دعماً محسّناً لرفع معدل الإطارات فوق الحد الافتراضي في روبلوكس، ومكتبة سكربتات محدّثة تضم أحدث ألعاب روبلوكس الشائعة.
+    </p>
+    <p>
+      فريق التطوير وعد بإطلاق نسخة محسّنة خلال النصف الثاني من 2026 تتضمن واجهة مصمّمة من جديد بشكل كامل، وأداء أعلى على الأجهزة القديمة، وميزات حصرية لمستخدمي المنطقة العربية.
+    </p>
+
+    <h2>هل هاك دلتا آمن للتحميل؟</h2>
+    <p>
+      الموقع الرسمي لهاك دلتا يوفر ملفات نظيفة وخالية من أي برامج ضارة. الملايين من المستخدمين حول العالم يستخدمونه يومياً دون مشاكل. المهم هو التحميل دائماً من المصادر الرسمية فقط، وتجنب أي مواقع مجهولة تدّعي تقديم نسخ معدّلة أو مهكرة من الأداة نفسها.
+
+    </p>
+    <p>
+      احذر من مواقع مزيفة تستخدم اسم دلتا وتوزع ملفات تحتوي على فيروسات أو برامج تجسس. الطريقة الأضمن هي التحميل دائماً من الروابط الرسمية مثل الرابط الموجود في هذه الصفحة.
+    </p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-darker">
+  <div class="section-header">
+    <div class="section-tag">❓ الأسئلة الشائعة</div>
+    <h2 class="section-title">أسئلة يسألها <span class="g">الجميع</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q">هل هاك دلتا مجاني بالكامل؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">نعم، هاك دلتا مجاني 100% بدون أي رسوم أو اشتراكات. يمكنك تحميله واستخدامه بجميع مميزاته دون دفع أي مبلغ.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">هل يحتاج هاك دلتا صلاحيات Root؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">لا، هاك دلتا لا يتطلب Root على أجهزة Android. يعمل مباشرة على الهاتف العادي مع تفعيل خيار التثبيت من مصادر غير معروفة فقط.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">هل يمكن استخدامه مع بلوكس فروت؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">نعم بالتأكيد. بلوكس فروت هي واحدة من أكثر الألعاب المدعومة في مكتبة هاك دلتا، مع عشرات السكربتات المخصصة لها.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">هل هاك دلتا آمن ولن يحظر حسابي؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">هاك دلتا يمتلك نظام حماية Anti-Ban متقدم يقلل خطر الحظر بشكل كبير. رغم ذلك، لا توجد أداة توفر ضماناً مطلقاً بنسبة 100%. ننصح بالحذر وعدم استخدام الحساب الرئيسي.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">كم مرة يحتاج التحديث؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">يصدر فريق دلتا تحديثات بانتظام كلما أصدر روبلوكس تحديثاً جديداً. التطبيق يُنبّهك تلقائياً عند توفر تحديث جديد.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">هل يعمل هاك دلتا على الأيفون؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">نعم، يتوفر هاك دلتا لأجهزة iOS. التثبيت يحتاج خطوات إضافية مقارنة بالأندرويد لكنه ممكن تماماً ويعمل بكفاءة عالية.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">ماذا أفعل إذا لم يعمل هاك دلتا؟ <span class="faq-arrow">▼</span></div>
+      <div class="faq-a">أولاً تأكد أنك تستخدم أحدث إصدار. ثانياً أعد تشغيل روبلوكس ثم هاك دلتا. إذا استمرت المشكلة، تأكد من وجود اتصال إنترنت جيد وأن اللعبة تحملت بالكامل قبل الحقن.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding: 90px 5%;" class="section-dark">
+  <div class="cta-section">
+    <h2>🎮 جاهز للانطلاق؟</h2>
+    <p>انضم لأكثر من 5 مليون لاعب يستخدمون هاك دلتا يومياً لتحويل تجربة روبلوكس إلى مستوى آخر. التحميل مجاني ويستغرق ثوانٍ فقط.</p>
+    <a href="https://deltaxexecutors.pro/%d8%aa%d8%ad%d9%85%d9%8a%d9%84/" class="btn-primary" target="_blank" style="font-size:1.2rem; padding: 20px 50px;">
+      ⬇️ تحميل هاك دلتا الآن — مجاناً
+    </a>
+    <p style="margin-top: 24px; font-size: 0.85rem; color: var(--gray);">✓ بدون مفتاح &nbsp;&nbsp; ✓ بدون إعلانات &nbsp;&nbsp; ✓ آخر إصدار 2026</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">هاك<span>دلتا</span></div>
+  <p style="color: var(--gray); font-size: 0.9rem; max-width: 500px; margin: 0 auto;">
+    الدليل العربي الأشمل لمنفّذ سكربتات روبلوكس — دلتا إكزيكيوتور
+  </p>
+  <div class="footer-links">
+    <a href="#features">المميزات</a>
+    <a href="#how">دليل التثبيت</a>
+    <a href="#scripts">السكربتات</a>
+    <a href="#faq">الأسئلة الشائعة</a>
+    <a href="https://deltaxexecutors.pro/" target="_blank">الموقع الرسمي</a>
+    <a href="https://deltaxexecutors.pro/%d8%aa%d8%ad%d9%85%d9%8a%d9%84/" target="_blank">تحميل</a>
+  </div>
+  <div class="footer-copy">
+    © 2026 هاك دلتا — جميع الحقوق محفوظة &nbsp;|&nbsp; هذا الموقع غير تابع رسمياً لـ Roblox Corporation
+  </div>
+</footer>
+
+<script>
+// Particles
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 1.5 + 0.3;
+    this.speedX = (Math.random() - 0.5) * 0.4;
+    this.speedY = (Math.random() - 0.5) * 0.4;
+    this.color = Math.random() > 0.5 ? 'rgba(255,215,0,' : 'rgba(0,229,255,';
+    this.opacity = Math.random() * 0.6 + 0.1;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+    if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = this.color + this.opacity + ')';
+    ctx.fill();
+  }
+}
+
+for (let i = 0; i < 120; i++) particles.push(new Particle());
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// FAQ Toggle
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// Scroll animations
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.feature-card, .script-card, .step-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
